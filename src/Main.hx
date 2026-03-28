@@ -441,7 +441,7 @@ class Main {
                     // we must calculate the value first...
                     variables.set(name, evalExpression(value));
                 case AFunctionDef(name, args, body):
-                    variables.set(name, (values:Array<Dynamic>) -> {
+                    variables.set(name, (values:Array<Dynamic>, line:Int) -> {
                         // save old values first
                         var saved:Map<String, Dynamic> = [for (argName in args) argName => variables.get(argName)];
                         for (index => argName in args) variables.set(argName, values[index]);

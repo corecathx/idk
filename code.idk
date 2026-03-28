@@ -1,0 +1,8 @@
+x = "woof";
+if (x == "wawa") {
+    print('big wawa found!!')
+} else {
+    print('no wawas found :(')
+}
+
+print(date());

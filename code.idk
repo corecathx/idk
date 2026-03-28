@@ -1,8 +1,19 @@
-x = "woof";
-if (x == "wawa") {
-    print('big wawa found!!')
-} else {
-    print('no wawas found :(')
+// variables and arithmetic
+x = 10;
+y = 3;
+result = x + y;
+
+// functions
+function greet(name) {
+    print(name);
+    return name;
 }
 
-print(date());
+// if / else if / else
+if (result > 10) {
+    greet("big number");
+} else if (result == 10) {
+    greet("exactly ten");
+} else {
+    greet("small number");
+}

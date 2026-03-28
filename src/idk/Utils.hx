@@ -1,6 +1,6 @@
-package;
+package idk;
 
-import Main.Token;
+import idk.Types;
 
 class Utils {
     public static function isNumeric(str:String):Bool {
